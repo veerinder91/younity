@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Younity</title>
+  <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">
+        <img src="assets/images/logo.png" alt="logo img"/>
+    </div>
+    
+
+    <!-- Search -->
+    <form class="search-box" role="search">
+     
+      <input type="text" placeholder="Search here..." aria-label="Search">
+      <button class="login_submit" type="submit"><i class="fa fa-search"></i></button>
+     
+    </form>
+
+    <!-- Menu Toggle -->
+    <div class="menu-toggle" aria-label="Menu" aria-expanded="false"><i class="fa fa-bars"></i></div>
+
+    <!-- Menu -->
+    <ul class="menu" id="menu">
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><button class="login-btn" id="loginBtn">Login</button></li>
+    </ul>
+
+     <!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Login</h2>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <input type="submit" value="Login">
+    </form>
+  </div>
+ </div>
+</nav>
+</header>
+
+<section class="hero_section">
+  <div class="hero_container">
+   <div class="hero_contact">
+    <h1>STAY IN THE GAME</h1>
+    <p class="hero_p">EVEN WHEN THE ROBOTS TAKE OVER.</p>
+    <p class="hero_p_one">Skill. Reskill. Upskill. Repeat.</p>
+    <p class="hero_p_second">Learn what you need to get where you want.</p>
+    <button class="get_counselled_btn">Get Counselled</button>
+    <div class="sell"></div>
+    <div class="sell_second"></div>
+    <div class="circle"></div>
+   </div>
+   <div class="hero_image">
+    <img src="assets/images/hero_img.webp" alt="Hero Image"/>
+   </div>
+  </div>
+</section>
+ 
+<section class="placement_section">
+ <div class="placement_container">
+ 
+  <h2>PLACEMENT GUARANTEED!</h2>
+ 
+ <div class="placement_contact">
+  <div class="placement_contact_box">
+    <img src="assets/images/placement.jpg"/>
+    <h3>30 DAYS OF Network Framework</h3>
+    <button class="enquire_btn_green">ENQUIRE NOW</button>
+  </div>
+  <div class="placement_contact_box">
+    <img src="assets/images/placement2.jpg"/>
+    <h3>30 DAYS OF Network Framework</h3>
+    <button class="enquire_btn_orange">ENQUIRE NOW</button>
+  </div>
+  <div class="placement_contact_box">
+    <img src="assets/images/placement3.jpg"/>
+    <h3>30 DAYS OF Network Framework</h3>
+    <button class="enquire_btn_green">ENQUIRE NOW</button>
+  </div>
+ </div>
+ </div>
+</section>
+
+<section class="info_section">
+ <div class="info_container">
+  <h2>Youth Dividend fuels India & we ignite their minds.</h2>
+  <div class="info_contact">
+   <div class="info_contact_box">
+    <h3>50+</h3>
+    <p>Courees</p>
+   </div>
+
+   <div class="info_contact_box">
+    <h3>2,00,000</h3>
+    <p>Leaners</p>
+   </div>
+
+   <div class="info_contact_box">
+    <h3>8500</h3>
+    <p>interships</p>
+   </div>
+
+   <div class="info_contact_box">
+    <h3>2700</h3>
+    <p>students</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+
+
+
+<section class="infomation">
+  <div class="info_container">
+    <div class="info_dark_theme">
+      <div>
+       <h3>We are not Coursera of India, We are Younity of the World</h3>
+       <p> <i class="fa fa-dot-circle-o" aria-hidden="true"></i> India’s Biggest Student Revolution in last 5 years!</p>
+       <p><i class="fa fa-dot-circle-o" aria-hidden="true"></i> 2,00,000+ Community members.</p>
+       <p><i class="fa fa-dot-circle-o" aria-hidden="true"></i> 365+ cities.</p>
+       <p><i class="fa fa-dot-circle-o" aria-hidden="true"></i>1L+ Hours live sessions.</p>
+       <p> <i class="fa fa-dot-circle-o" aria-hidden="true"></i>1L+ Hours live sessions.</p>
+       </div>
+       <div>
+        <p>Now available on:</p>
+        <button>ANDROID</button> <button>IOS</button>
+       </div>
+    </div>
+    <div class="info_light_theme"></div>
+  </div>
+</section>
+
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('menu');
+
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute("aria-expanded") === "true" || false;
+      toggle.setAttribute("aria-expanded", !expanded);
+      menu.classList.toggle('active');
+    });
+
+
+
+    // Modal
+  const modal = document.getElementById("loginModal");
+  const loginBtn = document.getElementById("loginBtn");
+  const closeBtn = document.querySelector(".close");
+
+  loginBtn.onclick = () => modal.style.display = "block";
+  closeBtn.onclick = () => modal.style.display = "none";
+  window.onclick = e => { if (e.target === modal) modal.style.display = "none"; }
+
+  // Responsive menu toggle
+  const toggleBtn = document.querySelector(".toggle-btn");
+  const navUl = document.querySelector(".navbar ul");
+
+  toggleBtn.onclick = () => navUl.classList.toggle("show");
+</script>
+</body>
+</html>
+
+
+
+
